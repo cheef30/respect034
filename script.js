@@ -50,7 +50,7 @@
     G[g].forEach(function (line, ry) { for (var cx = 0; cx < line.length; cx++) if (line[cx] === '1') map[ry + 1][x + cx] = 1; });
     x += G[g][0].length + 1;
   });
-  var shades = ['#1B6A88', '#2E86A8', '#3B97BA', '#4FA9C9', '#21779A', '#6BBAD4'];
+  var shades = ['#5FB6D3', '#7CC6DE', '#4FA9C9', '#93D3E6', '#3B97BA', '#A9DDEB'];
   var mo = document.getElementById('mosaic');
   mo.style.gridTemplateColumns = 'repeat(' + cols + ',1fr)';
   var seed = 7; function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
