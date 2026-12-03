@@ -256,6 +256,7 @@ a.ss-credit.ss-credit--mono { --ss-accent: currentColor; }
 }
 @media (max-width:600px){
   body{font-size:16px}
+  .hero__fade{background:linear-gradient(180deg,rgba(14,59,74,.55) 0,rgba(10,34,43,.45) 30%,rgba(10,34,43,.9) 100%)}
   .house__grid{grid-template-columns:minmax(0,1fr)}
   .cut{max-width:320px}
   .spec,.quotes{grid-template-columns:minmax(0,1fr)}
