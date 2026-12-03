@@ -5,7 +5,8 @@
   function onScroll() {
     var y = window.scrollY;
     nav.classList.toggle('is-solid', y > window.innerHeight * 0.75);
-    fab.classList.toggle('is-on', y > window.innerHeight * 0.9);
+    var footTop = document.querySelector('.foot').getBoundingClientRect().top;
+    fab.classList.toggle('is-on', y > window.innerHeight * 0.9 && footTop > window.innerHeight - 40);
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
