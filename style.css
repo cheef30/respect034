@@ -180,7 +180,7 @@ p{margin:0 0 1em}
 .book h2{color:#fff;margin-bottom:22px}
 .book__text p{color:#CFE3E9;max-width:42ch}
 .book__phone{display:grid;gap:4px;margin-top:34px}
-.book__phone a{font:500 clamp(2rem,1.4rem + 2vw,3rem)/1 var(--serif);color:#fff;text-decoration:none}
+.book__phone a{font:400 clamp(2rem,1.4rem + 2vw,3rem)/1 var(--serif);color:#fff;text-decoration:none}
 .book__phone span{font-size:15px;color:#A9C8D1}
 .form{background:var(--paper);color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,34px);display:grid;gap:16px}
 .form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
