@@ -154,6 +154,8 @@ p{margin:0 0 1em}
 .score{margin:0;display:flex;align-items:baseline;gap:10px;color:var(--pool-deep)}
 .score strong{font:400 2.4rem/1 var(--serif);color:var(--ink)}
 .score .stars{color:var(--brass)}
+.score span{white-space:nowrap}
+.score{flex-wrap:wrap}
 .reviews__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .q{margin:0;background:var(--paper);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
 .q blockquote{margin:0;font:400 1.15rem/1.5 var(--serif)}
