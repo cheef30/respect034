@@ -42,7 +42,7 @@ p{margin:0 0 1em}
 .nav.is-solid{background:rgba(244,246,245,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
 .nav__in{display:flex;align-items:center;gap:28px;height:76px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:500 1.35rem/1 var(--serif)}
-.brand em{font-style:italic;color:var(--brass)}
+.brand em{font-style:normal;color:var(--brass)}
 .nav.is-solid .brand em{color:var(--brass)}
 .mono{width:38px;height:38px;color:currentColor}
 .nav__links{display:flex;gap:26px;margin-left:auto}
@@ -63,11 +63,11 @@ p{margin:0 0 1em}
 .hero__media img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:settle 2.4s cubic-bezier(.2,.7,.1,1) .15s forwards}
 @keyframes fill{to{clip-path:inset(0 0 0 0)}}
 @keyframes settle{to{transform:scale(1)}}
-.hero__shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,79,104,.35) 0%,rgba(22,38,46,0) 30%,rgba(22,38,46,.15) 55%,rgba(22,38,46,.85) 100%)}
-.hero__in{position:relative;padding-top:140px;padding-bottom:clamp(56px,9vh,110px)}
+.hero__shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,30,38,.72) 0%,rgba(14,30,38,.45) 38%,rgba(14,30,38,0) 70%),linear-gradient(180deg,rgba(14,30,38,.45) 0%,rgba(14,30,38,0) 22%,rgba(14,30,38,0) 55%,rgba(14,30,38,.7) 100%)}
+.hero__in{position:relative;padding-top:120px;padding-bottom:clamp(56px,9vh,110px)}
 .hero__place{font-size:15px;font-weight:500;opacity:.9;margin-bottom:18px}
-.hero h1{font-size:clamp(2.7rem,1.4rem + 5.6vw,6.2rem);font-weight:500;max-width:14ch}
-.hero__lede{max-width:46ch;font-size:clamp(1.05rem,1rem + .3vw,1.25rem);margin:24px 0 34px;opacity:.95}
+.hero h1{font-size:min(clamp(2.6rem,1.4rem + 4.4vw,5.2rem),10.5vh);font-weight:600;max-width:13ch;text-shadow:0 2px 30px rgba(10,25,32,.35)}
+.hero__lede{max-width:44ch;font-size:clamp(1.05rem,1rem + .3vw,1.2rem);margin:20px 0 28px;opacity:.95}
 .hero__acts{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px}
 .hero__rating{position:absolute;right:max(20px,env(safe-area-inset-right,0px));bottom:clamp(56px,9vh,110px);display:grid;justify-items:end;gap:2px;text-align:right;font-size:14px}
 .hero__rating strong{font:500 3rem/1 var(--serif)}
