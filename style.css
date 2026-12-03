@@ -89,12 +89,11 @@ p{margin:0 0 1em}
 .building__intro h2{margin-bottom:20px}
 .building__intro p{color:var(--mist);max-width:40ch}
 .section-cut{display:grid;gap:0;border:1.5px solid var(--ink);border-bottom:0;background:var(--paper);position:relative;margin-top:6px}
-.section-cut::before{content:"";position:absolute;left:-1.5px;right:-1.5px;top:-34px;height:34px;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--ink) calc(50% - .5px),var(--ink) calc(50% + .5px),transparent calc(50% + 1px)) left/50% 100% no-repeat,linear-gradient(to top left,transparent calc(50% - 1px),var(--ink) calc(50% - .5px),var(--ink) calc(50% + .5px),transparent calc(50% + 1px)) right/50% 100% no-repeat;opacity:.9}
+.section-cut::before{content:"";position:absolute;left:-1.5px;right:-1.5px;top:-38px;height:38px;background:var(--ink);clip-path:polygon(0 100%,50% 0,100% 100%)}
 .floor{appearance:none;border:0;border-bottom:1.5px solid var(--ink);background:transparent;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:84px;padding:0 18px;cursor:pointer;color:var(--ink);text-align:left;position:relative;transition:background .25s ease}
 .floor__lvl{font-size:13px;color:var(--mist);font-weight:500}
 .floor__name{font:500 1.25rem/1.1 var(--serif)}
-.floor--apt{background-image:linear-gradient(90deg,transparent 18px,rgba(22,38,46,.08) 18px,rgba(22,38,46,.08) 46px,transparent 46px);background-size:64px 30px;background-repeat:repeat-x;background-position:right 18px top 14px}
-.floor--apt .floor__name,.floor--apt .floor__lvl{background:var(--paper);padding:2px 6px;margin:-2px -6px}
+.floor--apt::before{content:"";position:absolute;left:36%;right:36%;top:50%;height:30px;transform:translateY(-50%);background:repeating-linear-gradient(90deg,rgba(31,127,163,.16) 0 18px,transparent 18px 30px);pointer-events:none}
 .floor--pool{background:linear-gradient(0deg,var(--pool) 0 30%,transparent 30%),var(--paper);color:var(--ink)}
 .floor--pool::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background-image:linear-gradient(rgba(255,255,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.22) 1px,transparent 1px);background-size:9px 9px;pointer-events:none}
 .floor--cafe{min-height:96px;background:repeating-linear-gradient(90deg,var(--brass) 0 14px,#C9A56C 14px 28px) top/100% 10px no-repeat,var(--paper);padding-top:14px}
